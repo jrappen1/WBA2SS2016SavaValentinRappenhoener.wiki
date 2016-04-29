@@ -1,1 +1,1 @@
-Welcome to the WBA2SS2016SavaValentinRappenhoener wiki!
+WELCOME TO OUR PAGE
