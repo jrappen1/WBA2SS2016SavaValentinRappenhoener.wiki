@@ -29,7 +29,7 @@ Gummersbach finden.
     * Freunde einladen
     * mit Freunden kommunizieren (Message)
 * Artikelliste anlegen
-* Atikeliste durch weitere Artikel erweitern
+* Artikeliste durch weitere Artikel erweitern
 
 
 ##Anwendungslogik
