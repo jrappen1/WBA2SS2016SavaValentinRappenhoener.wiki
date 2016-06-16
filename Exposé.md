@@ -20,11 +20,6 @@ Gesuch oder ein Gebot online stellen und so Tauschpartner innerhalb des Standort
 Gummersbach finden. 
 
 ##Funktionen:
-##Dienstnutzer
-Es kann je nach Bedarf ein Gesuch oder Gebot online gestellt werden. Außerdem kategorisch
-sowie nach einer Schlagwortsuche die Applikation genutzt werden. So wird ein Ergebnis schneller
-und einfacher ausgegeben.
-
 ##Dienstanbieter
 * anlegen neuer Artikel 
 * Kommentarfunktion
@@ -36,7 +31,7 @@ und einfacher ausgegeben.
 * Artikelliste anlegen
 * Atikeliste durch weitere Artikel erweitern
 
-##Dienstnutzer
+
 ##Anwendungslogik
 * kategorisieren
 * favorisieren
