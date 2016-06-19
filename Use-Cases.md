@@ -26,7 +26,7 @@ Artikel einstellen
  </tr>
 </table>
 
-
+<br>
 Artikel auf Merkliste eintragen
 
 <table>
