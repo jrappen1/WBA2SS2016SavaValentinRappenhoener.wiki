@@ -1,6 +1,6 @@
 # Use Cases
 
-Artikel einstellen
+## Artikel einstellen
 
 <table>
  <tr>
@@ -27,7 +27,7 @@ Artikel einstellen
 </table>
 
 <br>
-Artikel auf Merkliste eintragen
+##Artikel auf Merkliste eintragen
 
 <table>
  <tr>
