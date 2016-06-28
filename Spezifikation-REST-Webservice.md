@@ -17,6 +17,7 @@
 | /user/{id}/article/{id}   |  PUT   | Artikel aktualisieren    | application/json    |application/json    |
 |  /user/{id}/article/{id}   | DELETE    |Löschen der Artikel     | application/json	    | application/json	   |
 | /user/Merkzettel/article    |  POST	|  Merken eines Artikels für später   |  application/json   |  application/json|
+| /user/Merkzettel/article    |  GET    |  Ausgabe des Merkzettels   |  application/json   |  application/json|
 | /user/Merkzettel/article/{id}    |   DELETE  |Löschen eines gemerkten Artikels     | application/json    |application/json |
 | /category   |  GET | Kategorien erhalten	    |  application/json	   | application/json|
 | /user/{id}/message/{id}    | GET |  abrufen der Nachrichten	   | application/json	    | application/json	   |
