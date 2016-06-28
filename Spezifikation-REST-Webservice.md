@@ -11,11 +11,11 @@
 | /user/{id}/Bewertung	  | PUT  |Aktualisiere Bewertung  | application/json  | application/json  |
 |/user/{id}/Bewertung | POST  | Bewerten eines Benutzers| /text/html    | /text/xml   |
 | /user/{id}/Bewertung   | DELETE | Löschen der eigenen vergebenen Bewertung  |  application/json | application/json|
-|  /article   | GET    |  Listet alle Artikel auf   | application/json    |  application/json  |
-| /article    |  POST   |  Anlegen eines neuen Artikels   | application/json    | application/json   |
-|/article/{id}   |GET	     |  Bestimmten Artikel abrufen	   | application/json	    |  application/json	  |
-| /article/{id}   |  PUT   | Artikel aktualisieren    | application/json    |application/json    |
-|  /article/{id}   | DELETE    |Löschen der Artikel     | application/json	    | application/json	   |
+|  /user/{id}/article   | GET    |  Listet alle Artikel auf   | application/json    |  application/json  |
+| /user/{id}/article    |  POST   |  Anlegen eines neuen Artikels   | application/json    | application/json   |
+|/user/{id}/article/{id}   |GET	     |  Bestimmten Artikel abrufen	   | application/json	    |  application/json	  |
+| /user/{id}/article/{id}   |  PUT   | Artikel aktualisieren    | application/json    |application/json    |
+|  /user/{id}/article/{id}   | DELETE    |Löschen der Artikel     | application/json	    | application/json	   |
 | /user/Merkzettel    |  POST	|  Merken eines Artikels für später   |  application/json   |  application/json|
 | /user/Merkzettel    |   DELETE  |Löschen eines gemerkten Artikels     | application/json    |application/json |
 | /category   |  GET | Kategorien erhalten	    |  application/json	   | application/json|
