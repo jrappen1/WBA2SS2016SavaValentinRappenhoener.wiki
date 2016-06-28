@@ -7,7 +7,6 @@
 | /user/{id}  | GET   | Zurückgeben der Information über andere Benutze  |  application/json|application/json   |
 |/user/{id} |PUT  | Aktualisiere Benutzer  | application/json  | application/json  |
 | /user/{id}  |  DELETE	 | löschen eines Benutzers  | application/json	  | application/json  |
-| /user/{id}/Einladung  |  POST	 | Einladen potenzieller Kunden	  | application/json	  |application/json   |
 | /user/{id}/Bewertung	  |  GET | Bewertung eines Benutzers anschauen  |  /text/html | /text/html  |
 | /user/{id}/Bewertung	  | PUT  |Aktualisiere Bewertung  | application/json  | application/json  |
 |/user/{id}/Bewertung | POST  | Bewerten eines Benutzers| /text/html    | /text/xml   |
