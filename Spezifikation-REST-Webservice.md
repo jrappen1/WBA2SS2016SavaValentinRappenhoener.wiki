@@ -5,7 +5,7 @@
 | /user/*  | GET  | Listet alle Benutzer/Freunde auf  | text/plain  | application/json  |
 | /user/*  | POST |  Anlegen eines neuen Benutzers | application/json  | application/json  |
 | /user/{id}  | GET   | Zurückgeben der Information über andere Benutze  |  application/json|application/json   |
-|/user/{id} |PUT  | Aktualisiere Benutzerliste  | application/json  | application/json  |
+|/user/{id} |PUT  | Aktualisiere Benutzer  | application/json  | application/json  |
 | /user/{id}  |  DELETE	 | löschen eines Benutzers  | application/json	  | application/json  |
 | /user/{id}/Einladung  |  POST	 | Einladen potenzieller Kunden	  | application/json	  |application/json   |
 | /user/{id}/Bewertung	  |  GET | Bewertung eines Benutzers anschauen  |  /text/html | /text/html  |
