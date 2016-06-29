@@ -49,7 +49,7 @@
   <td>Beschreibung</td><td>1. User nutzt Registrationsfunktion<br>2. User füllt Formular aus <br>3. User bestätigt Eingabe<br>4. System speichert User in Datenbank<br>5. System gibt User Registrationsbestätigung</td>
  </tr>
  <tr>
-  <td>Extensions</td><td>2a. Einträge im Formular sind falsch und Client benachrichtigt User<br>            1. Username schon vergeben<br>            2. Email Adresse bereits vorhanden<br>4a. Serververbindung schlägt fehl: Client informiert User über Fehler und endet in Failed End Condition</td>
+  <td>Extensions</td><td>2a. Einträge im Formular sind falsch und Client benachrichtigt User<br>2a1. Username schon vergeben<br>2a2. Email Adresse bereits vorhanden<br>4a. Serververbindung schlägt fehl: Client informiert User über Fehler und endet in Failed End Condition</td>
  </tr>
 </table>
 
