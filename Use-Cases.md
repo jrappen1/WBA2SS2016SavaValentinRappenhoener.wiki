@@ -131,3 +131,4 @@
  <tr>
   <td>Beschreibung</td><td>1. User nutzt Funktion "bewerten"<br>2. User gibt Feedback und Bewertung für den anderen User ein <br>3. User bestätigt seine Eingabe <br> 4. System fügt die Bewertung der Bewertungsliste des Users hinzu</td>
  </tr>
+</table>
