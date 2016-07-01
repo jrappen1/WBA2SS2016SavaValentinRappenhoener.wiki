@@ -49,7 +49,7 @@ Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie könn
 
 ## Use Cases
 
-## Artikel einstellen
+### Artikel einstellen
 
 <table>
  <tr>
@@ -76,7 +76,7 @@ Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie könn
 </table>
 
 <br>
-##Userregistration
+###Userregistration
 
 <table>
  <tr>
@@ -104,7 +104,7 @@ Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie könn
 
 
 <br>
-##Einloggen eines Users
+###Einloggen eines Users
 
 <table>
  <tr>
@@ -131,7 +131,7 @@ Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie könn
 </table>
 
 <br>
-##Artikel auf Merkliste eintragen
+###Artikel auf Merkliste eintragen
 
 <table>
  <tr>
@@ -159,7 +159,7 @@ Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie könn
 
 
 <br>
-##Bewerten eines Users
+###Bewerten eines Users
 
 <table>
  <tr>
