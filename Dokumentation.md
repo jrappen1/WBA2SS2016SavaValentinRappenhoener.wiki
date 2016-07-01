@@ -1,30 +1,28 @@
-# Vorwort
+## Vorwort
   Diese Dokumentation soll einen Einblick in das WBA2 - Projekt „Share your stuff“ des SS2016 geben und auf die Aufgabenstellungen der Workshops eingegangen werden, wo zunächst ein REST - Dienstanbieter (Service) auf Basis von nodeJS konzipiert und erstellt wurde und der Test nur mit einem commandline Interface stattgefunden hat. Anschließend wird der interne Aufbau und die Funktionalität des Dienstnutzers beschrieben, der aus einem NodeJS - basierten Web Server besteht und einen Browser als Schnittstelle nutzt. Anschließend folgt als Fazit eine kritische Reflexion des Erreichten und Nicht-Erreichten. 
 
-Aufgabenstellung und Ziel
+##Aufgabenstellung und Ziel
 
 Der Workshop soll die zentralen Konzepte der Datenmodellierung, synchrone sowie möglichst asynchrone Interaktion durch praktische Umsetzung mit aktuellen Werkzeugen auf nodeJS - Basis vertiefen, die unten stehender Referenzarchitektur entspricht.
 Die Abgabe des Codes erfolgt mittels GitHub, sodass die Commit - Operationen der einzelnen Teammitglieder zu den jeweiligen Diensten nachvollziehbar sind.
 Im Detail:
-	Vom Web Service bereitgestellten Dienste in Form einer Tabelle spezifizieren, die zur Implementation des Dienstanbieters benötigt werden
+1. Vom Web Service bereitgestellten Dienste in Form einer Tabelle spezifizieren, die zur Implementation des Dienstanbieters benötigt werden
 
-Fertigstellung des Web Services mit den zuvor spezifizierten Ressourcen der REST - Architektur
+2. Fertigstellung des Web Services mit den zuvor spezifizierten Ressourcen der REST - Architektur
 
-Drei Use - Cases definieren für den Dienstnutzer des Projektes
+3. Drei Use - Cases definieren für den Dienstnutzer des Projektes
 
-Realisierung des Dienstnutzers
-
+4. Realisierung des Dienstnutzers
 
 Hinweis: In der Dokumentation wurde eine andere Nummerierung vorgenommen.
 
 
-
-Exposé und Projektidee - Share your Stuff
+##Exposé und Projektidee - Share your Stuff
 
 Im Folgenden wird auf die Ideenfindung eingegangen wobei zu Beginn der Projektarbeit noch zwei weitere Vorschläge gemacht wurden. Zum Einen eine Applikation, die den Benutzer davor warnen soll wenn es in Gummersbach zu Schauern kommt, sowie einer Mitfahrgelegenheit zwischen Gummersbach und Köln. Diese wurden allerdings verworfen, da bei der Umsetzung eventuelle Risiken bezüglich der zu lösenden Aufgabenstellungen gekommen wären. 
 Allerdings sei ebenso vorab gesagt, dass manche Dienste nicht implementiert wurden, sodass der Umfang des Systems den Rahmen des temporalen Möglichen nicht sprengen. 
   
-##Problemszenario:
+Problemszenario:
 Günther hat bald ein Blinddate. Er will sein schönstes frisch gewaschenes Hemd bügeln. Aber er besitzt kein Bügeleisen. Gabriel schon. Er will am Wochenende campen, braucht dafür aber einen Wasserkocher. Welch Zufall, dass Günther einen hat. Jetzt wäre es klasse, wenn die zwei zueinander finden und sich austauschen könnten.
 Lösungsansatz:
 Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie können entweder ein Gesuch oder ein Gebot online stellen und so Tauschpartner innerhalb des Standortes Gummersbach finden.
@@ -48,6 +46,7 @@ Anwendungslogik:
 	•	Artikelliste bearbeiten, hinzufügen, löschen
 	•	User kann Nachrichten abrufen, verfassen und verschicken und löschen
 
+##Use Cases
 
 
 
@@ -55,23 +54,14 @@ Anwendungslogik:
 
 
 
-
-Use Cases
-
-
-
-
-
-
-
-Dokumentation des Services
+##Dokumentation des Services
 1. REST Spezifikation Angabe der Ressourcen, der dafür vorgesehenen http Verben und deren Semantik
 Ein Web Service realisiert verteilte Anwendungen durch plattformunabhängige Software Komponenten. Die unten aufgeführten Ressourcen, wurden definiert und die eine Beziehung zueinander haben, im System miteinander verknüpft.
 
 		
 
 
-Dokumentation des Dienstnutzers
+##Dokumentation des Dienstnutzers
 
 Beschreibung der Anwendungslogik und der Datenhaltung
 
