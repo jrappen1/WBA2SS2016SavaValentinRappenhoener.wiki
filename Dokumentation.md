@@ -184,6 +184,7 @@ Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie könn
 
 ##Dokumentation des Services
 **1. REST Spezifikation Angabe der Ressourcen, der dafür vorgesehenen http Verben und deren Semantik**
+
 Ein Web Service realisiert verteilte Anwendungen durch plattformunabhängige Software Komponenten. Die unten aufgeführten Ressourcen, wurden definiert und die eine Beziehung zueinander haben, im System miteinander verknüpft.
 
 ##Spezifikation REST Webservice
