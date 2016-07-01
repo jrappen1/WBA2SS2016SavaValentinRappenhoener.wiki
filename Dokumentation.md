@@ -93,6 +93,39 @@ Zum Frontend gehören zum einen die Frameworks CSS sowie Bootstrap, die im Umgan
 
 	http Request - Methode um Anfragen zu stellen, die dem Client ermöglichen sollen, 				Dateien abzurufen, Formular abzusenden
 
+
+
+Vorgehensweise und Irrwege
+
+Im Folgenden soll der Arbeitsprozess im Verlauf des Projektes beschreiben und aufgetretene Schwierigkeiten aufgezeigt werden.
+
+Das Vorgehen orientiert sich zu großen Teilen an den Meilensteinen des Workshops. Während dieser Termine reichte die Zeit jedoch nicht, um ein zufriedenstellendes Ergebnis zu erreichen, weshalb hauptsächlich außerhalb der Termine gearbeitet wurde.
+
+Der Prozess zur Erstellung und Bearbeitung des Projektes kann in die folgenden Phasen eingeteilt werden:
+
+1.	Ideenfindung
+Für die Realisierung eines Projektes benötigt man eine passende Idee.  
+Das System sollte nach den Prinzipien von REST (Representational State Transfer) entwickelt werden.  Die Auswahl fiel auf einen Tauschservice, vorrangig für Studenten.
+
+2.	Dienstanbieter und Dienstnutzer
+Auf die Idee folgt die Implementierung. Die Definition der erforderlichen Ressourcen des Systems und deren Implementierung als auch Nutzung wurden zuerst umgesetzt. Dies wurde beispielsweise durch die Erstellung einer Tabelle für die Ressourcen und ihre HTTP-Methoden und deren Code-Umsetzung verwirklicht. Anschließend wurde der Dienstnutzer realisiert.
+
+3.	REST-Konformität
+Da die REST-Prinzipien als Vorgabe galten, galten diese als Orientierung und mussten berücksichtigt werden.
+
+4.	Client Umsetzung
+Um dem System eine Basis zu liefern, wurde eine Webseite gewählt. So können sämtliche Funktionen präsentiert und ausgeführt werden. Diese galt es zu erstellen und gestalten.
+
+Während der Umsetzung gab es einige Irrwege und Probleme, die zu bewältigen waren. Optimal wäre hier die Reihenfolge nach den Meilensteinen des Workshops.
+
+Eine Schwierigkeit bestand darin, mit den neuen Prinzipen und Techniken umzugehen. Beispielsweise benötigte die Umsetzung des Dienstanbieters mittels der HTTP-Methoden mehr Zeit, da die vorgegebene Datenbank (Redis) für alle Gruppenmitglieder unbekannt war.  
+Aufgrund dieser und weiterer Probleme befand sich das System in ständiger Weiterentwicklung.
+
+Eines dieser weiteren Probleme war die finale Verknüpfung aller Bestandteile. Aufgrund von unzureichenden Informationen benötigte dies sehr viel Zeit, was zur Schmälerung der umgesetzten Funktionalitäten zu einem bestimmten Zeitpunkt führte.
+
+Der größte „Irrweg“ war somit der Umgang mit neuen, komplexen Thematiken wie REST und Redis.
+
+
 Fazit
 
 Im Folgenden soll das Projekt kritisch reflektiert werden. 
