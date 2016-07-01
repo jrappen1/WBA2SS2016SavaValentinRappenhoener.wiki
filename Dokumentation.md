@@ -1,11 +1,11 @@
 ## Vorwort
-  Diese Dokumentation soll einen Einblick in das WBA2 - Projekt „Share your stuff“ des SS2016 geben und auf die Aufgabenstellungen der Workshops eingegangen werden, wo zunächst ein REST - Dienstanbieter (Service) auf Basis von nodeJS konzipiert und erstellt wurde und der Test nur mit einem commandline Interface stattgefunden hat. Anschließend wird der interne Aufbau und die Funktionalität des Dienstnutzers beschrieben, der aus einem NodeJS - basierten Web Server besteht und einen Browser als Schnittstelle nutzt. Anschließend folgt als Fazit eine kritische Reflexion des Erreichten und Nicht-Erreichten. 
+Diese Dokumentation soll einen Einblick in das WBA2 - Projekt „Share your stuff“ des SS2016 geben und auf die Aufgabenstellungen der Workshops eingegangen werden, wo zunächst ein REST - Dienstanbieter (Service) auf Basis von nodeJS konzipiert und erstellt wurde und der Test nur mit einem commandline Interface stattgefunden hat. Anschließend wird der interne Aufbau und die Funktionalität des Dienstnutzers beschrieben, der aus einem NodeJS - basierten Web Server besteht und einen Browser als Schnittstelle nutzt. Anschließend folgt als Fazit eine kritische Reflexion des Erreichten und Nicht-Erreichten. 
 
 ##Aufgabenstellung und Ziel
 
 Der Workshop soll die zentralen Konzepte der Datenmodellierung, synchrone sowie möglichst asynchrone Interaktion durch praktische Umsetzung mit aktuellen Werkzeugen auf nodeJS - Basis vertiefen, die unten stehender Referenzarchitektur entspricht.
 Die Abgabe des Codes erfolgt mittels GitHub, sodass die Commit - Operationen der einzelnen Teammitglieder zu den jeweiligen Diensten nachvollziehbar sind.
-Im Detail:
+**Im Detail:
 1. Vom Web Service bereitgestellten Dienste in Form einer Tabelle spezifizieren, die zur Implementation des Dienstanbieters benötigt werden
 
 2. Fertigstellung des Web Services mit den zuvor spezifizierten Ressourcen der REST - Architektur
@@ -27,24 +27,25 @@ Günther hat bald ein Blinddate. Er will sein schönstes frisch gewaschenes Hemd
 Lösungsansatz:
 Die Applikation hilft Günther und Gabriel nun, das Problem zu lösen. Sie können entweder ein Gesuch oder ein Gebot online stellen und so Tauschpartner innerhalb des Standortes Gummersbach finden.
 
-Dienstanbieter Dienste:
-	•	anlegen neuer Artikel
-	•	Kommentarfunktion
-	•	Volltextsuche der Artikel-Namen
-	•	Filtern der Rezepte nach einzelnen Kategorien
-	•	teilen mit Freunden
-Freunde einladen
-mit Freunden kommunizieren (Message)
-	•	Artikelliste anlegen
-	•	Artikeliste durch weitere Artikel erweitern
-Anwendungslogik:
-	•	kategorisieren
-	•	favorisieren
-	•	teilen
-	•	eigene Artikel einfügen
-	•	Artikel und User kommentieren, bewerten
-	•	Artikelliste bearbeiten, hinzufügen, löschen
-	•	User kann Nachrichten abrufen, verfassen und verschicken und löschen
+**Dienstanbieter Dienste:**
+* anlegen neuer Artikel
+* Kommentarfunktion
+* Volltextsuche der Artikel-Namen
+* Filtern der Rezepte nach einzelnen Kategorien
+* teilen mit Freunden
+* Freunde einladen
+  * mit Freunden kommunizieren (Message)
+  * Artikelliste anlegen
+* Artikeliste durch weitere Artikel erweitern
+
+**Anwendungslogik:**
+* kategorisieren
+* favorisieren
+* teilen
+* eigene Artikel einfügen
+* Artikel und User kommentieren, bewerten
+* Artikelliste bearbeiten, hinzufügen, löschen
+* User kann Nachrichten abrufen, verfassen und verschicken und löschen
 
 ##Use Cases
 
@@ -55,7 +56,7 @@ Anwendungslogik:
 
 
 ##Dokumentation des Services
-1. REST Spezifikation Angabe der Ressourcen, der dafür vorgesehenen http Verben und deren Semantik
+**1. REST Spezifikation Angabe der Ressourcen, der dafür vorgesehenen http Verben und deren Semantik**
 Ein Web Service realisiert verteilte Anwendungen durch plattformunabhängige Software Komponenten. Die unten aufgeführten Ressourcen, wurden definiert und die eine Beziehung zueinander haben, im System miteinander verknüpft.
 
 		
@@ -63,29 +64,30 @@ Ein Web Service realisiert verteilte Anwendungen durch plattformunabhängige Sof
 
 ##Dokumentation des Dienstnutzers
 
-Beschreibung der Anwendungslogik und der Datenhaltung
+**Beschreibung der Anwendungslogik und der Datenhaltung**
 
 Die Logik des Dienstnutzers besteht im Wesentlichen darin, als Vermittler zwischen Dienstgeber und dem Browser zu fungieren. Dabei werden anwendungsrelevante Daten vom Server verarbeitet, wie z.B. wenn ein POST - Befehl auf eine Ressource gesendet und daraufhin an den Dienstgeber weitergeleitet wird. 
 Ursprünglich wurde überlegt verschiedene Funktionalitäten in die Anwendungslogik zu implementieren. Unter Anderem das „Teilen“ oder favorisieren der Artikel. Diese beiden Ideen wurden schließlich verworfen, da der damit zusammenhängende Aufwand zu groß geworden wäre. 
 Während der Umsetzung wurde folgende Methode implementiert:
 
-	Bewertung unter einem Artikel abgeben
-Die Nutzer können nach dem Ausleihen der angebotenen Gegenstände eine Bewertung des anderen Users abgeben. Dabei werden auf dem Profil der User die ersten zehn aktuellsten Bewertungen angezeigt. 
+_**Bewertung unter einem Artikel abgeben**_
+Die Nutzer können nach dem Ausleihen der angebotenen Gegenstände eine Bewertung des anderen Users abgeben. Dabei werden auf dem Profil der User die ersten zehn aktuellsten Bewertungen angezeigt.
 
 Die Daten werden auf den Servern der jeweiligen Dienste, Dienstanbieter und Dienstnutzer, gespeichert.
 
-Präsentationslogik
+**Präsentationslogik**
 
 Bei der Umsetzung der Präsentationslogik wurden vielerlei Werkzeuge verwendet. Dabei geht es im Allgemeinen um die Darstellung der Geschäftsobjekte. 
 Zum Frontend gehören zum einen die Frameworks CSS sowie Bootstrap, die im Umgang mit HTML bedingt sind, um das Styling und Layout gemäß der Webseite umsetzen zu können. Ferner wurden noch andere Methoden angewandt, um die Ressourcen sichtbar zu machen:
 
-	Faye - ermöglicht das Veröffentlichen und „subscriben“ verschiedener Nachrichten
+`Faye - ermöglicht das Veröffentlichen und „subscriben“ verschiedener Nachrichten`
 
-	http Request - Methode um Anfragen zu stellen, die dem Client ermöglichen sollen, 				Dateien abzurufen, Formular abzusenden
+`http Request - Methode um Anfragen zu stellen, die dem Client ermöglichen sollen, 				Dateien abzurufen, Formular abzusenden`
 
 
+##Dokumentation zum Prozess
 
-Vorgehensweise und Irrwege
+**Vorgehensweise und Irrwege**
 
 Im Folgenden soll der Arbeitsprozess im Verlauf des Projektes beschreiben und aufgetretene Schwierigkeiten aufgezeigt werden.
 
@@ -93,17 +95,17 @@ Das Vorgehen orientiert sich zu großen Teilen an den Meilensteinen des Workshop
 
 Der Prozess zur Erstellung und Bearbeitung des Projektes kann in die folgenden Phasen eingeteilt werden:
 
-1.	Ideenfindung
+_**1.	Ideenfindung**_
 Für die Realisierung eines Projektes benötigt man eine passende Idee.  
 Das System sollte nach den Prinzipien von REST (Representational State Transfer) entwickelt werden.  Die Auswahl fiel auf einen Tauschservice, vorrangig für Studenten.
 
-2.	Dienstanbieter und Dienstnutzer
+**_2.	Dienstanbieter und Dienstnutzer_**
 Auf die Idee folgt die Implementierung. Die Definition der erforderlichen Ressourcen des Systems und deren Implementierung als auch Nutzung wurden zuerst umgesetzt. Dies wurde beispielsweise durch die Erstellung einer Tabelle für die Ressourcen und ihre HTTP-Methoden und deren Code-Umsetzung verwirklicht. Anschließend wurde der Dienstnutzer realisiert.
 
-3.	REST-Konformität
+_**3.	REST-Konformität**_
 Da die REST-Prinzipien als Vorgabe galten, galten diese als Orientierung und mussten berücksichtigt werden.
 
-4.	Client Umsetzung
+_**4.	Client Umsetzung**_
 Um dem System eine Basis zu liefern, wurde eine Webseite gewählt. So können sämtliche Funktionen präsentiert und ausgeführt werden. Diese galt es zu erstellen und gestalten.
 
 Während der Umsetzung gab es einige Irrwege und Probleme, die zu bewältigen waren. Optimal wäre hier die Reihenfolge nach den Meilensteinen des Workshops.
@@ -116,7 +118,7 @@ Eines dieser weiteren Probleme war die finale Verknüpfung aller Bestandteile. A
 Der größte „Irrweg“ war somit der Umgang mit neuen, komplexen Thematiken wie REST und Redis.
 
 
-Fazit
+###Fazit
 
 Im Folgenden soll das Projekt kritisch reflektiert werden. 
 Dabei ist zu sagen, dass das Projekt zum derzeitigen Zeitpunkt noch nicht abgeschlossen ist, da der Arbeitsaufwand nicht im Bereich des Möglichen lag. Die erwähnten Komplikationen (siehe Irrwege) führten zu einem massiven Zeitverlust. 
